@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="app">
+    <div class="mode-switcher">
+      <button class="mode-btn active" data-mode="work" id="btn-work">工作</button>
+      <button class="mode-btn" data-mode="break" id="btn-break">休息</button>
+    </div>
+
+    <div class="timer-display" id="timer-display">25:00</div>
+
+    <div class="progress-ring">
+      <svg width="200" height="200">
+        <circle class="progress-bg" cx="100" cy="100" r="90"></circle>
+        <circle class="progress-fill" cx="100" cy="100" r="90" id="progress-circle"></circle>
+      </svg>
+    </div>
+
+    <div class="controls">
+      <button class="control-btn primary" id="btn-start">开始</button>
+      <button class="control-btn" id="btn-pause">暂停</button>
+      <button class="control-btn" id="btn-reset">重置</button>
+    </div>
+
+    <div class="float-toggle">
+      <button class="float-btn" id="btn-float">悬浮窗模式</button>
+      <button class="float-btn hidden" id="btn-normal">恢复窗口</button>
+    </div>
+  </div>
+
+  <div class="container compact hidden" id="compact-app">
+    <div class="compact-timer" id="compact-timer">25:00</div>
+    <div class="compact-controls">
+      <button class="compact-btn" id="compact-start">▶</button>
+      <button class="compact-btn" id="compact-pause">⏸</button>
+      <button class="compact-btn" id="compact-normal">⛶</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

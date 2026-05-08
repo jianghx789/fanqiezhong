@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: linear-gradient(135deg, #faf8f5 0%, #f0ede8 100%);
+  color: #4a4a4a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.container {
+  text-align: center;
+  padding: 32px;
+  width: 100%;
+}
+
+.mode-switcher {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.mode-btn {
+  padding: 8px 24px;
+  border: 2px solid #e0dcd5;
+  border-radius: 24px;
+  background: #fff;
+  color: #8a8580;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mode-btn:hover {
+  border-color: #d4a574;
+  color: #d4a574;
+}
+
+.mode-btn.active {
+  background: #d4a574;
+  border-color: #d4a574;
+  color: #fff;
+}
+
+.timer-display {
+  font-size: 80px;
+  font-weight: 200;
+  letter-spacing: 4px;
+  color: #5c5c5c;
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-ring {
+  margin: 16px auto;
+  width: 200px;
+  height: 200px;
+}
+
+.progress-ring svg {
+  transform: rotate(-90deg);
+}
+
+.progress-bg {
+  fill: none;
+  stroke: #e8e4de;
+  stroke-width: 8;
+}
+
+.progress-fill {
+  fill: none;
+  stroke: #d4a574;
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 565.48;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.control-btn {
+  padding: 12px 32px;
+  border: none;
+  border-radius: 28px;
+  background: #fff;
+  color: #6a6a6a;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+
+.control-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.control-btn.primary {
+  background: #d4a574;
+  color: #fff;
+}
+
+.control-btn.primary:hover {
+  background: #c49464;
+}
+
+.float-toggle {
+  margin-top: 24px;
+}
+
+.float-btn {
+  padding: 8px 20px;
+  border: 1px solid #d0ccc5;
+  border-radius: 16px;
+  background: transparent;
+  color: #9a9590;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.float-btn:hover {
+  border-color: #d4a574;
+  color: #d4a574;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Compact mode */
+.container.compact {
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.compact-timer {
+  font-size: 28px;
+  font-weight: 300;
+  color: #5c5c5c;
+  font-variant-numeric: tabular-nums;
+}
+
+.compact-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.compact-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: #d4a574;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.compact-btn:hover {
+  background: #c49464;
+  transform: scale(1.1);
+}
